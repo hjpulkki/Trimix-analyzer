@@ -42,7 +42,7 @@ Updated list of materials based on lising in [Printables: Trimix Analyser V2](ht
 | He Sensor          | MD62                              | [AliExpress](https://www.aliexpress.com/item/32725880118.html)      | Most expensive part                                                                 |
 | O₂ Sensor          | Original CITY AO2                 |                                                                     | Old cells from JJ CCR (or any other CCR probably)                                   |
 | U1                 | Voltage Regulator – LM316 / LM317 | [AliExpress](https://www.aliexpress.com/item/32364424866.html)      | LM317 in the kit works                                                              |
-| Seeduino           | Seeeduino XIAO                    | [AliExpress](https://www.aliexpress.com/item/1005001728616918.html) | Ensure you don't order the XIAO Grove Shield                                        |
+| Seeduino           | Seeeduino XIAO SAMD21             | [AliExpress](https://www.aliexpress.com/item/1005009296423418.html) |                                         |
 | ADS1115            | 16-bit I2C ADC                    | [AliExpress](https://www.aliexpress.com/item/1005005973975124.html) | —                                                                                   |
 | Display            | 1.3’’ OLED 128×64                 | [AliExpress](https://www.aliexpress.com/item/32844104782.html)      | Verify correct size and 4‑pin version                                               |
 | Terminals          | 3×2P & 2×3P                       | [AliExpress](https://www.aliexpress.com/item/1005001711075410.html) | Wrong part! Pin spacing must be 2.5 mm (0.1")                                       |
@@ -54,7 +54,7 @@ Updated list of materials based on lising in [Printables: Trimix Analyser V2](ht
 | R8                 | 10 kΩ resistor                    | —                                                                   | brown‑black‑black‑red‑brown                                                         |
 | R9                 | 220 Ω resistor                    | —                                                                   | red‑red‑brown‑gold                                                                  |
 | PCB                | PCB (Gerbers on Printables)       | Order from [JLCPCB](https://jlcpcb.com/)                            | Gerber files available on [Printables](https://www.printables.com/model/677331-trimix-analyser-v2) |
-| Inserts            | M3×12 inserts or print‑in threads | —                                                                   | Alternate: updated 3D model for direct screws                                       |
+| Bolts | M2 4mm and M3 12mm | —                                                  | M2 should be 4mm long, but I managed to get by with 6mm by using 3d printed spacers. 12MM for M3 bolts.  |
 
 ### Battery & Portable Power Parts
 

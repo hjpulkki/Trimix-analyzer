@@ -452,7 +452,7 @@ void validate_nonlinear_calibration(float a, float b){
       return;
   }
 
-  if (a <= 0 || a > (20.9 / MIN_O2_CALIB)) {
+  if (a <= 0 || a > 2*(20.9 / MIN_O2_CALIB)) {
       apply_linear_calibration();
       show_bottom_message(
           "O2 Sensor Weak",

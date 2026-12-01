@@ -54,7 +54,7 @@ Updated list of materials based on lising in [Printables: Trimix Analyser V2](ht
 | R8                 | 10 kΩ resistor                    | —                                                                   | brown‑black‑black‑red‑brown                                                         |
 | R9                 | 220 Ω resistor                    | —                                                                   | red‑red‑brown‑gold                                                                  |
 | PCB                | PCB (Gerbers on Printables)       | Order from [JLCPCB](https://jlcpcb.com/)                            | Gerber files available on [Printables](https://www.printables.com/model/677331-trimix-analyser-v2) |
-| Inserts            | M3×12 inserts or print‑in threads | —                                                                   | Alternate: updated 3D model for direct screws                                       |
+| Bolts | M2 4mm and M3 12mm | —                                                  | M2 should be 4mm long, but I managed to get by with 6mm by using 3d printed spacers. 12MM for M3 bolts.  |
 
 ### Battery & Portable Power Parts
 
